@@ -315,8 +315,10 @@ este fix, el tile arrancaría a negro.**
    el core de Switch.
 2. **Core GooseStation**: compilado a mano, sin paquete ni entrada en `updater/git.txt`.
    → Decidir cómo distribuirlo (su licencia es CC-BY-NC-ND y prohíbe redistribuir).
-3. **Vita3K**: no es AppImage (es un `.7z` extraído) y no tiene `.home`, así que ni es
-   portable ni se le despliegan configs. → Revisar.
+3. **Vita3K**: resuelto. `updater/git.txt` apunta a `Vita3K/Vita3K-builds`, que publica
+   `Vita3K-aarch64.AppImage` (verificado en el build 4492, 02/12/2026);
+   `deploy-lanzar-sh.sh` le crea el `.home` portable y `deploy-manifest.txt` despliega
+   las 3 configs por juego. Pendiente solo el firmware (importación manual en la GUI).
 4. **PCSX2**: sin build ARM, su entrada del manifiesto se omite (best-effort).
 5. **`setup_arm64_apps.py`: RETIRADO (18/09).** Era un instalador headless con la lista de
    repos hardcodeada y **sin conectar al flujo** (nadie lo llamaba); el **Updater**
