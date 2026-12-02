@@ -1572,7 +1572,6 @@ echo "Resumen: $OK convertidas, $FAIL fallidas (de $TOTAL)"
                     return
                 else:
                     data = res.json()
-                data = res.json()
                 # Gitea devuelve la LISTA de releases (GitHub, un release suelto):
                 # hay que quedarse con el que corresponde al tag elegido. Sin esto
                 # el Eden fallaba con "'list' object has no attribute 'get'".
